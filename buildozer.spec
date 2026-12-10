@@ -1,6 +1,6 @@
 [app]
 [android]
-android.sdk.build_tools_version = 33.0
+android.sdk.build_tools_version = 34.0.0
 title = Ajedrez de Madera
 package.name = ajedrezdemadera
 package.domain = org.ejemplo
