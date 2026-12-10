@@ -1,2 +1,2 @@
-# .github-workflows-build.yml
+# ajedrez
 ajedrez ligero para android 
